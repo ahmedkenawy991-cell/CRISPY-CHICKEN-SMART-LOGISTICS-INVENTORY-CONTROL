@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "module": "route_planning_readiness",
+  "status": "blocked_pending_verified_inputs",
+  "dispatch_origin": "FAC-01",
+  "return_to_origin_required": true,
+  "fleet": {
+    "registered_vehicles": 5,
+    "minimum_required_fields_per_vehicle": [
+      "driver_id",
+      "payload_capacity_kg",
+      "usable_volume_m3",
+      "fuel_consumption_l_per_100km",
+      "refrigeration_capability",
+      "roadworthiness_status",
+      "availability_window"
+    ],
+    "route_assignment_allowed_only_when_all_required_fields_verified": true
+  },
+  "site_readiness": {
+    "coordinates_required_for_each_active_destination": true,
+    "road_network_distance_and_duration_required": true,
+    "delivery_window_required": true,
+    "daily_demand_and_unit_required": true,
+    "service_time_required": true,
+    "unverified_sites_must_be_excluded_from_auto_planning": true
+  },
+  "known_sites": {
+    "operating_restaurant_branches_named": 11,
+    "reported_operating_restaurant_branches": 12,
+    "unidentified_branch_code": "BR-12",
+    "cloud_kitchen_code": "CK-01",
+    "cloud_kitchen_delivery_only": true,
+    "cloud_kitchen_manufacturing_allowed": false,
+    "central_factory_code": "FAC-01",
+    "mussafah_m4_is_separate_from_factory": true,
+    "hamdan_and_electra_are_distinct": true,
+    "hamdan_electra_management_reported_minimum_separation_km": 8,
+    "planned_branch_code": "BR-13",
+    "planned_branch_name": "Al Nuaimiya, Ajman",
+    "planned_branch_excluded_until_opening_confirmed": true
+  },
+  "inventory_constraints": {
+    "only_distribution_ready_stock_is_loadable": true,
+    "frozen_awaiting_approved_thaw_is_not_loadable": true,
+    "loaded_stock_is_in_transit_not_branch_stock": true,
+    "branch_stock_increases_only_on_confirmed_receipt": true,
+    "partial_receipts_supported": true,
+    "movement_requires_unique_reference": true,
+    "prevent_double_counting": true
+  },
+  "route_constraints": {
+    "all_routes_start_at": "FAC-01",
+    "all_routes_end_at": "FAC-01",
+    "capacity_must_not_be_exceeded": true,
+    "cold_chain_compatibility_required": true,
+    "urgent_requests_rank_ahead_of_ordinary_requests": true,
+    "ordinary_request_fulfilment_limit_hours": 36,
+    "no_route_generation_from_straight_line_distance": true,
+    "no_fabricated_traffic_or_fuel_savings": true,
+    "manager_approval_required_before_dispatch": true
+  },
+  "external_dependencies": {
+    "geocoding_provider": "not_selected",
+    "routing_provider": "not_selected",
+    "traffic_provider": "not_selected",
+    "api_credentials_configured": false
+  },
+  "readiness_gates": [
+    {
+      "gate": "site_master",
+      "status": "blocked",
+      "reason": "One of the 12 reported existing restaurant branches is not yet identified; exact coordinates and verified road-network access are also missing."
+    },
+    {
+      "gate": "vehicle_master",
+      "status": "blocked",
+      "reason": "Driver, payload capacity, usable volume, refrigeration, fuel consumption, roadworthiness and availability are not verified for the five vehicles."
+    },
+    {
+      "gate": "daily_demand",
+      "status": "not_configured",
+      "reason": "No verified daily branch demand or delivery windows are connected."
+    },
+    {
+      "gate": "routing_service",
+      "status": "not_selected",
+      "reason": "No road-routing or traffic provider has been selected or configured."
+    },
+    {
+      "gate": "dispatch_approval",
+      "status": "required",
+      "reason": "A manager must approve each route and loading plan before dispatch."
+    }
+  ]
+}
