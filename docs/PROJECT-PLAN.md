@@ -66,3 +66,13 @@ Chicken, sauces and packaging supplies are intentionally left for the developmen
 
 ## Non-negotiable control principle
 **NO BRANCH OUT OF STOCK — NO UNTRACKED DELIVERY — NO UNCONTROLLED INVENTORY.**
+
+
+## Stock movement and proof-of-delivery control
+- A dispatch/load transaction reserves the quantity against the selected ready factory lot and removes it from the factory's unallocated available balance.
+- Loaded quantity is recorded as vehicle custody / in-transit stock. It is not branch stock.
+- Branch inventory increases only from a receipt confirmation tied to the original movement and a unique proof-of-delivery (POD) reference.
+- Partial receipts are supported. The unreceived balance remains in transit; accepted quantity cannot exceed the remaining quantity.
+- Reused load references and reused POD references must be rejected. Movement, dispatch, receipt and discrepancy events require timestamps and audit history.
+- Shortage, damage or rejection is recorded as an exception and must not silently increase branch on-hand stock.
+- The prototype currently demonstrates these rules in browser-local storage only. Production implementation requires authenticated users, server-side atomic transactions, row-level permissions, immutable movement/receipt ledger, concurrency-safe idempotency keys and controlled correction/reversal workflows.
