@@ -10,7 +10,7 @@ All dashboard figures and vehicle statuses are illustrative. No live database, G
 
 ## Current network facts
 - One central kitchen/factory in Mussafah, separate from the Mussafah M4 restaurant.
-- Three large refrigerated distribution vehicles, with provision for an additional standby/emergency vehicle.
+- Five delivery vehicles depart from the Mussafah central factory; individual capacity, driver, refrigeration and fuel-consumption specifications remain pending verification.
 - Twelve existing restaurant branches are reported; eleven are named in the supplied directory. One remains unidentified and must not be invented.
 - Silicon Oasis cloud kitchen is a branch-equivalent inventory/receiving site with its own stock account; online delivery only, no manufacturing.
 - Al Nuaimiya, Ajman is the planned thirteenth branch and remains marked planned until opening is confirmed.
