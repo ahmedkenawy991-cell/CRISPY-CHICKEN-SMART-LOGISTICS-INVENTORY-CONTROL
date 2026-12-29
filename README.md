@@ -17,7 +17,7 @@ All dashboard figures and vehicle statuses are illustrative. No live database, G
 
 - Hamdan and Electra are at least 8 km apart per management; do not treat them as adjacent. Exact map points/routes still require verification.\n- Factory operations require a daily post-loading vehicle audit (efficiency, fuel, defects with immediate escalation) and a stock-readiness split between distribution-ready and frozen-awaiting-thaw quantities. Frozen-awaiting-thaw stock is not loadable.\n\nSee `data/site-register.json` and `docs/PROJECT-PLAN.md`.
 
-## Deferred master data
+## Stock movement prototype\n- `stock-movements.html` demonstrates factory-to-vehicle-to-branch movement, partial receipt, unique POD reference checks, in-transit balances and CSV export.\n- It shares the local demo factory stock store with `factory-control.html`; loaded stock is deducted from factory available quantity and is not added to branch stock until receipt confirmation.\n- This is browser-local demonstration data, not a production ledger. Production requires server-side atomic transactions, authentication, permissions and immutable audit records.\n\n## Deferred master data
 Chicken, sauces and packaging supplies are intentionally deferred to the development stage. The future SKU model will support configurable categories, units, pack sizes, lots, expiry dates and storage requirements.
 
 ## Development sequence
