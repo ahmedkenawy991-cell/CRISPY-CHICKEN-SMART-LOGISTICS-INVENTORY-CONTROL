@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "data_status": "management-supplied directory; not independently geocoded",
+  "reported_existing_restaurant_branches": 12,
+  "named_existing_restaurant_branches": 11,
+  "unidentified_existing_branch_count": 1,
+  "sites": [
+    {"code":"BR-01","name":"Shabiya 11","area":"Mohamed Bin Zayed City ME11","emirate":"Abu Dhabi","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-02","name":"Mussafah M4","area":"Mussafah M4","emirate":"Abu Dhabi","site_type":"restaurant","operating_status":"operating","note":"Separate from the central kitchen/factory."},
+    {"code":"BR-03","name":"Hamdan Street","area":"Al Danah, opposite Sun & Sand Sports","emirate":"Abu Dhabi","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-04","name":"Electra Street","area":"Al Danah, opposite LLH Hospital","emirate":"Abu Dhabi","site_type":"restaurant_drive_through","operating_status":"operating"},
+    {"code":"BR-05","name":"Khalidiya","area":"Khalidiya Tower, opposite Grand Store","emirate":"Abu Dhabi","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-06","name":"Muroor","area":"Muroor Road, Al Sa'adah","emirate":"Abu Dhabi","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-07","name":"Al Barsha","area":"Al Barsha First","emirate":"Dubai","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-08","name":"Al Hudaiba","area":"Al Hudaiba / Al Satwa","emirate":"Dubai","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-09","name":"Al Rigga","area":"Al Rigga Road, Al Muraqqabat, Deira","emirate":"Dubai","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-10","name":"Al Karama","area":"Al Karama","emirate":"Dubai","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-11","name":"Al Majaz 2","area":"Al Majaz 2","emirate":"Sharjah","site_type":"restaurant","operating_status":"operating"},
+    {"code":"BR-12","name":"Unconfirmed branch","area":null,"emirate":null,"site_type":"restaurant","operating_status":"pending_confirmation","note":"The user reports 12 existing branches, but only 11 restaurant locations are currently named. Do not invent this location."},
+    {"code":"CK-01","name":"Silicon Oasis Cloud Kitchen","area":"Dubai Silicon Oasis","emirate":"Dubai","site_type":"cloud_kitchen_delivery_only","operating_status":"operating","inventory_account_required":true,"dine_in":false},
+    {"code":"FAC-01","name":"Mussafah Central Kitchen / Factory","area":"Mussafah","emirate":"Abu Dhabi","site_type":"central_kitchen_factory","operating_status":"operating","inventory_source_of_truth":true,"note":"Separate facility from restaurant branch BR-02."},
+    {"code":"BR-13","name":"Al Nuaimiya","area":"Al Nuaimiya","emirate":"Ajman","site_type":"restaurant","operating_status":"planned","opening_confirmation_required":true}
+  ],
+  "notes": [
+    "The planned Ajman location must not be counted as operating until the user confirms opening.",
+    "The factory is a separate logistics facility, not a restaurant branch.",
+    "The cloud kitchen is a separate delivery-only operating site with its own stock account."
+  ]
+}
