@@ -9,9 +9,10 @@ Open `index.html` locally or through GitHub Pages after Pages is configured. The
 All dashboard figures and vehicle statuses are illustrative. No live database, GPS, route engine, stock balances, driver roster or temperature telemetry is connected. The schematic map is not a navigable or geospatially accurate map.
 
 ## Current network facts
+- Confirmed operating network: 12 sites total — 11 restaurants plus one delivery-only cloud kitchen in Silicon Oasis.
 - One central kitchen/factory in Mussafah, separate from the Mussafah M4 restaurant.
 - Five delivery vehicles depart from the Mussafah central factory; individual capacity, driver, refrigeration and fuel-consumption specifications remain pending verification.
-- Twelve existing restaurant branches are reported; eleven are named in the supplied directory. One remains unidentified and must not be invented.
+- The confirmed operating network is 12 sites: 11 restaurant branches plus the Silicon Oasis delivery-only cloud kitchen. All 11 restaurant names are identified in the management-supplied directory.
 - Silicon Oasis cloud kitchen is a branch-equivalent inventory/receiving site with its own stock account; online delivery only, no manufacturing.
 - Al Nuaimiya, Ajman is the planned thirteenth branch and remains marked planned until opening is confirmed.
 
