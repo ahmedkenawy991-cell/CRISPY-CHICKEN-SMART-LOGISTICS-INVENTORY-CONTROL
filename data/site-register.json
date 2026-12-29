@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "data_status": "management-supplied directory; not independently geocoded",
-  "reported_existing_restaurant_branches": 12,
+  "data_status": "management-confirmed operating network: 11 restaurants plus Silicon Oasis delivery-only cloud kitchen; exact coordinates not independently geocoded",
+  "reported_existing_restaurant_branches": 11,
   "named_existing_restaurant_branches": 11,
-  "unidentified_existing_branch_count": 1,
+  "unidentified_existing_branch_count": 0,
   "sites": [
     {
       "code": "BR-01",
@@ -64,11 +64,12 @@
     },
     {
       "code": "BR-08",
-      "name": "Al Hudaiba",
-      "area": "Al Hudaiba / Al Satwa",
+      "name": "Satwa",
+      "area": "Satwa",
       "emirate": "Dubai",
       "site_type": "restaurant",
-      "operating_status": "operating"
+      "operating_status": "operating",
+      "note": "Normalized from the management-supplied site list; exact address and coordinates still require verification."
     },
     {
       "code": "BR-09",
@@ -93,15 +94,6 @@
       "emirate": "Sharjah",
       "site_type": "restaurant",
       "operating_status": "operating"
-    },
-    {
-      "code": "BR-12",
-      "name": "Unconfirmed branch",
-      "area": null,
-      "emirate": null,
-      "site_type": "restaurant",
-      "operating_status": "pending_confirmation",
-      "note": "The user reports 12 existing branches, but only 11 restaurant locations are currently named. Do not invent this location."
     },
     {
       "code": "CK-01",
@@ -137,6 +129,7 @@
     }
   ],
   "notes": [
+    "Management-confirmed operating network: 11 restaurant branches plus CK-01 Silicon Oasis Cloud Kitchen (12 operating sites total).",
     "The planned Ajman location must not be counted as operating until the user confirms opening.",
     "The factory is a separate logistics facility, not a restaurant branch.",
     "The cloud kitchen is a separate delivery-only operating site with its own stock account.",
