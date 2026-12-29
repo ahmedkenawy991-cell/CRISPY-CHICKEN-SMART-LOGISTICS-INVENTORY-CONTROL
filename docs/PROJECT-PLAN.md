@@ -5,9 +5,9 @@ A standalone management system for the Crispy Chicken UAE supply network. It is 
 
 ## Operating network
 - One central kitchen/factory in Mussafah. This is a logistics facility, not the Mussafah M4 restaurant.
-- Three large refrigerated distribution vehicles.
+- Three large refrigerated distribution vehicles, with the ability to register and activate an additional standby/emergency vehicle when required.
 - Twelve existing branches are reported by management; eleven restaurant locations are currently named in the supplied directory. The unnamed twelfth branch must be confirmed before it is added.
-- Silicon Oasis is a delivery-only cloud kitchen with its own inventory account; it is not a dine-in branch.
+- Silicon Oasis cloud kitchen is treated as a branch-equivalent inventory and receiving site with its own stock account. It handles online delivery orders only and performs no manufacturing or production.
 - Ajman Al Nuaimiya is the planned thirteenth branch. Do not mark it operating until opening is confirmed.
 
 ## Operating rules
@@ -18,7 +18,7 @@ A standalone management system for the Crispy Chicken UAE supply network. It is 
 5. A branch receipt is recorded only after confirmation/proof of delivery.
 6. Use FEFO for perishable stock. Product-specific temperature limits must be configured from approved food-safety requirements; do not apply one assumed temperature to all products.
 7. Driver coverage is shift-based across 24 hours. Include rest, handover and backup arrangements.
-8. GPS is planned for a later integration; it is not active in this prototype.
+8. GPS is planned for a later integration; it is not active in this prototype.\n9. Hamdan Street and Electra Street are at least 8 km apart according to management. They must not be treated as adjacent or as one local coverage zone. Their exact coordinates and actual route distance must be verified before routing or dispatch decisions.\n10. The factory must publish a live-readiness breakdown: distribution-ready stock, frozen stock awaiting approved thawing, and other stock not ready for dispatch. Frozen stock awaiting thawing is not available stock and cannot be allocated or loaded.\n11. Complete a daily factory vehicle audit after loading. Record each vehicle's roadworthiness/operational efficiency, fuel level, refrigeration readiness and any defects. Any defect must be escalated immediately and the affected vehicle held from dispatch until cleared.\n12. A standby/emergency vehicle must have a recorded vehicle profile, driver/shift assignment, capacity, refrigeration status, fuel and pre-dispatch inspection before use.
 
 ## Replenishment model
 Q = max(0, D × T + S − A − I)
@@ -37,10 +37,10 @@ Suggested priority bands (configurable):
 - P4: stable — no unnecessary replenishment.
 
 ## Modules
-1. Central kitchen: SKU master, inventory, preparation, lot/expiry and loading.
+1. Central kitchen: SKU master, inventory, preparation, lot/expiry and loading; daily visibility of ready-to-distribute vs frozen-awaiting-thaw stock.
 2. Inventory control: branch balances, consumption, forecasting and replenishment.
 3. Dispatch control: request queue, urgency, vehicle allocation and route planning.
-4. Fleet management: vehicle capacity, refrigeration compartments, drivers, shifts, maintenance and GPS integration.
+4. Fleet management: vehicle capacity, refrigeration compartments, drivers, shifts, maintenance, emergency vehicle activation, daily post-loading audits and GPS integration.
 5. Branch operations: requests, receiving, shortages, returns and stock confirmation.
 6. Management reporting: availability, fulfilment, accuracy, waste and delivery performance.
 
@@ -59,7 +59,7 @@ Suggested priority bands (configurable):
 - No live GPS, routing, inventory, driver, temperature or order feeds are connected.
 - Do not reuse the customer ordering project's Supabase database or credentials without separate explicit approval.
 - No live stock, route ETA, vehicle location or driver availability may be inferred from demo values.
-- Keep audit history for stock movements, dispatch changes, approvals and branch receipts.
+- Keep audit history for stock movements, dispatch changes, approvals and branch receipts.\n- Keep a daily factory readiness snapshot and vehicle audit log; defect escalation must be timestamped and traceable.\n- Never classify frozen stock awaiting thawing as ready, available, allocated or loaded inventory.
 
 ## Deferred master-data categories
 Chicken, sauces and packaging supplies are intentionally left for the development stage. The SKU model must support configurable categories, units, pack sizes, storage conditions, batches, expiry dates and supplier references without requiring those item details to be supplied now.
