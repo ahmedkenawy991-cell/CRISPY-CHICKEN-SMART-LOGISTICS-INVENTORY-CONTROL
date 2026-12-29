@@ -1,3 +1,36 @@
 # Crispy Chicken — Smart Logistics & Inventory Control
 
-Initial project scaffold. The operational dashboard prototype will be added after GitHub write access is available.
+Standalone UAE logistics and inventory management project for the central kitchen, branches, cloud kitchen and refrigerated fleet.
+
+## Prototype
+Open `index.html` locally or through GitHub Pages after Pages is configured. The current screen is a responsive bilingual (English/Arabic) control-tower prototype with overview metrics, a schematic UAE network, fleet snapshot, sample site register and navigation placeholders for the next modules.
+
+## Important data notice
+All dashboard figures and vehicle statuses are illustrative. No live database, GPS, route engine, stock balances, driver roster or temperature telemetry is connected. The schematic map is not a navigable or geospatially accurate map.
+
+## Current network facts
+- One central kitchen/factory in Mussafah, separate from the Mussafah M4 restaurant.
+- Three large refrigerated distribution vehicles.
+- Twelve existing restaurant branches are reported; eleven are named in the supplied directory. One remains unidentified and must not be invented.
+- Silicon Oasis is a delivery-only cloud kitchen with its own stock account.
+- Al Nuaimiya, Ajman is the planned thirteenth branch and remains marked planned until opening is confirmed.
+
+See `data/site-register.json` and `docs/PROJECT-PLAN.md`.
+
+## Deferred master data
+Chicken, sauces and packaging supplies are intentionally deferred to the development stage. The future SKU model will support configurable categories, units, pack sizes, lots, expiry dates and storage requirements.
+
+## Development sequence
+1. Confirm site register and zones.
+2. Design SKU, inventory and stock-movement schema.
+3. Configure factory and branch stock accounts.
+4. Implement dynamic replenishment and approvals.
+5. Implement dispatch, vehicle allocation and proof of delivery.
+6. Add driver shifts, cold-chain records and fleet maintenance.
+7. Integrate GPS/routing only after selecting and approving providers.
+8. Pilot with real deliveries before rollout.
+
+## Safety and separation
+This repository is independent from the Crispy Chicken customer ordering project. Do not reuse its database, credentials or production workflows without separate explicit approval. No production data or secrets belong in this repository.
+
+**NO BRANCH OUT OF STOCK — NO UNTRACKED DELIVERY — NO UNCONTROLLED INVENTORY.**
