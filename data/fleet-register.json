@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "fleet_count": 5,
+  "dispatch_origin": "FAC-01",
+  "dispatch_origin_name": "Mussafah Central Kitchen / Factory",
+  "operating_rule": "All five delivery vehicles depart from the central factory in Mussafah. Return to the same facility after completing their assigned routes.",
+  "vehicles": [
+    {
+      "vehicle_code": "VH-01",
+      "status": "pending_configuration",
+      "driver": null,
+      "capacity": null,
+      "fuel_consumption_l_per_100km": null,
+      "refrigeration_specification": null,
+      "assigned_sites": [],
+      "notes": "Vehicle exists in the five-vehicle fleet; operational specifications must be entered before route optimization."
+    },
+    {
+      "vehicle_code": "VH-02",
+      "status": "pending_configuration",
+      "driver": null,
+      "capacity": null,
+      "fuel_consumption_l_per_100km": null,
+      "refrigeration_specification": null,
+      "assigned_sites": [],
+      "notes": "Vehicle exists in the five-vehicle fleet; operational specifications must be entered before route optimization."
+    },
+    {
+      "vehicle_code": "VH-03",
+      "status": "pending_configuration",
+      "driver": null,
+      "capacity": null,
+      "fuel_consumption_l_per_100km": null,
+      "refrigeration_specification": null,
+      "assigned_sites": [],
+      "notes": "Vehicle exists in the five-vehicle fleet; operational specifications must be entered before route optimization."
+    },
+    {
+      "vehicle_code": "VH-04",
+      "status": "pending_configuration",
+      "driver": null,
+      "capacity": null,
+      "fuel_consumption_l_per_100km": null,
+      "refrigeration_specification": null,
+      "assigned_sites": [],
+      "notes": "Vehicle exists in the five-vehicle fleet; operational specifications must be entered before route optimization."
+    },
+    {
+      "vehicle_code": "VH-05",
+      "status": "pending_configuration",
+      "driver": null,
+      "capacity": null,
+      "fuel_consumption_l_per_100km": null,
+      "refrigeration_specification": null,
+      "assigned_sites": [],
+      "notes": "Vehicle exists in the five-vehicle fleet; operational specifications must be entered before route optimization."
+    }
+  ],
+  "planning_constraints": [
+    "Do not invent vehicle capacities, drivers, fuel consumption or refrigeration specifications.",
+    "Optimize routes using confirmed site coordinates and real road-network travel data.",
+    "Keep Hamdan Street and Electra Street as separate locations; management states they are at least 8 km apart.",
+    "Silicon Oasis Cloud Kitchen is delivery-only, has its own stock account, and does not manufacture or produce food.",
+    "Factory FAC-01 is separate from restaurant branch Mussafah M4.",
+    "The 12th existing restaurant branch remains unidentified pending management confirmation.",
+    "Ajman Al Nuaimiya is planned branch #13 and must not be treated as operating until opening is confirmed."
+  ]
+}
