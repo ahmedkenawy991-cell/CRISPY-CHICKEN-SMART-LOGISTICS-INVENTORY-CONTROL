@@ -27,8 +27,7 @@
   },
   "known_sites": {
     "operating_restaurant_branches_named": 11,
-    "reported_operating_restaurant_branches": 12,
-    "unidentified_branch_code": "BR-12",
+    "reported_operating_restaurant_branches": 11,
     "cloud_kitchen_code": "CK-01",
     "cloud_kitchen_delivery_only": true,
     "cloud_kitchen_manufacturing_allowed": false,
@@ -38,7 +37,8 @@
     "hamdan_electra_management_reported_minimum_separation_km": 8,
     "planned_branch_code": "BR-13",
     "planned_branch_name": "Al Nuaimiya, Ajman",
-    "planned_branch_excluded_until_opening_confirmed": true
+    "planned_branch_excluded_until_opening_confirmed": true,
+    "operating_sites_total_including_cloud_kitchen": 12
   },
   "inventory_constraints": {
     "only_distribution_ready_stock_is_loadable": true,
@@ -70,7 +70,7 @@
     {
       "gate": "site_master",
       "status": "blocked",
-      "reason": "One of the 12 reported existing restaurant branches is not yet identified; exact coordinates and verified road-network access are also missing."
+      "reason": "The 11 restaurant branches and Silicon Oasis cloud kitchen are identified; exact coordinates and verified road-network access for each active destination are still missing."
     },
     {
       "gate": "vehicle_master",
