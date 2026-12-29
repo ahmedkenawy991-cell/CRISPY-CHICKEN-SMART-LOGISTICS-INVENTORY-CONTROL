@@ -10,12 +10,12 @@ All dashboard figures and vehicle statuses are illustrative. No live database, G
 
 ## Current network facts
 - One central kitchen/factory in Mussafah, separate from the Mussafah M4 restaurant.
-- Three large refrigerated distribution vehicles.
+- Three large refrigerated distribution vehicles, with provision for an additional standby/emergency vehicle.
 - Twelve existing restaurant branches are reported; eleven are named in the supplied directory. One remains unidentified and must not be invented.
-- Silicon Oasis is a delivery-only cloud kitchen with its own stock account.
+- Silicon Oasis cloud kitchen is a branch-equivalent inventory/receiving site with its own stock account; online delivery only, no manufacturing.
 - Al Nuaimiya, Ajman is the planned thirteenth branch and remains marked planned until opening is confirmed.
 
-See `data/site-register.json` and `docs/PROJECT-PLAN.md`.
+- Hamdan and Electra are at least 8 km apart per management; do not treat them as adjacent. Exact map points/routes still require verification.\n- Factory operations require a daily post-loading vehicle audit (efficiency, fuel, defects with immediate escalation) and a stock-readiness split between distribution-ready and frozen-awaiting-thaw quantities. Frozen-awaiting-thaw stock is not loadable.\n\nSee `data/site-register.json` and `docs/PROJECT-PLAN.md`.
 
 ## Deferred master data
 Chicken, sauces and packaging supplies are intentionally deferred to the development stage. The future SKU model will support configurable categories, units, pack sizes, lots, expiry dates and storage requirements.
