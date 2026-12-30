@@ -5,8 +5,8 @@ A standalone management system for the Crispy Chicken UAE supply network. It is 
 
 ## Operating network
 - One central kitchen/factory in Mussafah. This is a logistics facility, not the Mussafah M4 restaurant.
-- Three large refrigerated distribution vehicles, with the ability to register and activate an additional standby/emergency vehicle when required.
-- Twelve existing branches are reported by management; eleven restaurant locations are currently named in the supplied directory. The unnamed twelfth branch must be confirmed before it is added.
+- Three large vehicles are the confirmed daily distribution baseline. Any additional standby/emergency vehicles must be separately verified and remain inactive until their role and specifications are confirmed.
+- Twelve operating receiving/sales sites are confirmed: eleven restaurant branches plus the Silicon Oasis delivery-only cloud kitchen. Silicon Oasis is included in the twelve and has its own stock account.
 - Silicon Oasis cloud kitchen is treated as a branch-equivalent inventory and receiving site with its own stock account. It handles online delivery orders only and performs no manufacturing or production.
 - Ajman Al Nuaimiya is the planned thirteenth branch. Do not mark it operating until opening is confirmed.
 
