@@ -75,6 +75,20 @@ Use server-side atomic transactions and row-level permissions. Enforce unique di
 5. Add the operations map and agent visit module using the same site register and role model.
 6. Add approved GPS/routing integration; pilot with a small controlled group and reconcile every stock movement before rollout.
 
+## Existing backend baseline (read-only audit, 2026-12-30)
+
+A separate Supabase project named `CRISPY-CHICKEN-LOGISTICS` already exists and is healthy. It is separate from the customer-ordering project.
+
+- Nine public logistics tables exist and RLS is enabled on each: sites, vehicles, products, inventory balances, dispatches, dispatch lines, stock movements, audit events and user/site access.
+- `logistics_sites` currently has 14 records: eleven restaurant sites, Silicon Oasis Cloud Kitchen, Mussafah Central Kitchen / Factory, and planned Al Nuaimiya.
+- `logistics_vehicles` has five placeholder records (VH-01 through VH-05). Driver, capacity, volume, fuel and refrigeration details are unset; all five availability and roadworthiness states are unverified. Do not infer that all five are active daily large vehicles. The user-confirmed daily baseline is three large vehicles.
+- Products, inventory balances, dispatches, dispatch lines, stock movements, audit events and user/site access currently contain zero records.
+- The database migration history currently reports no recorded migrations, and no Edge Functions are deployed.
+- The inspected public-table RLS policies are SELECT policies only. Authenticated insert/update workflows, role assignments and operational RPCs are not yet present in the inspected schema.
+- The Supabase advisor reports six performance warnings where auth/JWT expressions in RLS policies may be evaluated per row. These are performance findings, not evidence of a confirmed access-control bypass; review and optimize them before scaling.
+
+This is an inspection snapshot only. No SQL, policy, user, seed-data or production changes were made during the audit.
+
 ## Explicit non-actions
 
 - No connection to the customer-ordering database or its credentials.
